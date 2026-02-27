@@ -1,0 +1,54 @@
+{
+  "agents": {
+    "trend_research_agent": {
+      "agent_id": "69a16ce56571fcb7931b5757",
+      "name": "Trend Research Agent",
+      "provider": "perplexity",
+      "model": "sonar-pro",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "tools": [],
+      "response_schema_file": "response_schemas/trend_research_agent_response.json"
+    },
+    "content_creation_agent": {
+      "agent_id": "69a16ce6e64a6ab5efd55c6d",
+      "name": "Content Creation Agent",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "tools": [],
+      "response_schema_file": "response_schemas/content_creation_agent_response.json"
+    },
+    "publishing_agent": {
+      "agent_id": "69a16d0f095ad0316e3ee70b",
+      "name": "Publishing Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.2,
+      "top_p": 1,
+      "tools": ["TWITTER_CREATION_OF_A_POST"],
+      "response_schema_file": "response_schemas/publishing_agent_response.json"
+    },
+    "engagement_agent": {
+      "agent_id": "69a16d10c630aea0386cccd6",
+      "name": "Engagement Agent",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "tools": ["TWITTER_RECENT_SEARCH", "TWITTER_USER_LOOKUP_ME", "TWITTER_CREATION_OF_A_POST"],
+      "response_schema_file": "response_schemas/engagement_agent_response.json"
+    },
+    "analytics_agent": {
+      "agent_id": "69a16d11c630aea0386cccd8",
+      "name": "Analytics Agent",
+      "provider": "openai",
+      "model": "gpt-5.2",
+      "temperature": 0.4,
+      "top_p": 1,
+      "tools": ["TWITTER_RECENT_SEARCH", "TWITTER_USER_LOOKUP_ME", "TWITTER_POST_LOOKUP_BY_POST_ID"],
+      "response_schema_file": "response_schemas/analytics_agent_response.json"
+    }
+  }
+}

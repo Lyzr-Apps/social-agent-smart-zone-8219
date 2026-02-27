@@ -1,0 +1,40 @@
+{
+  "agent_name": "Trend Research Agent",
+  "agent_id": "69a16ce56571fcb7931b5757",
+  "description": "Researches current social media trends, hashtags, and viral topics in the user's niche using live web search. Presents findings with content angle suggestions in a casual, friendly tone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "trends": [
+      {
+        "topic": "string",
+        "relevance_score": "string",
+        "why_trending": "string",
+        "content_angles": [
+          "string"
+        ],
+        "hashtags": [
+          "string"
+        ]
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "trends": [
+      {
+        "topic": "sample string",
+        "relevance_score": "sample string",
+        "why_trending": "sample string",
+        "content_angles": [
+          "sample string"
+        ],
+        "hashtags": [
+          "sample string"
+        ]
+      }
+    ],
+    "summary": "sample string"
+  }
+}

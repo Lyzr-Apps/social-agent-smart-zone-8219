@@ -1,0 +1,38 @@
+{
+  "agent_name": "Content Creation Agent",
+  "agent_id": "69a16ce6e64a6ab5efd55c6d",
+  "description": "Generates social media post drafts (captions, threads, hooks) based on user-provided topics or trend research output. Writes in a casual, friendly tone with hashtag suggestions and post variations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "posts": [
+      {
+        "variation_number": "number",
+        "hook": "string",
+        "caption": "string",
+        "hashtags": [
+          "string"
+        ],
+        "character_count": "number"
+      }
+    ],
+    "topic_used": "string",
+    "tone": "string"
+  },
+  "example_response": {
+    "posts": [
+      {
+        "variation_number": 0,
+        "hook": "sample string",
+        "caption": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "character_count": 0
+      }
+    ],
+    "topic_used": "sample string",
+    "tone": "sample string"
+  }
+}

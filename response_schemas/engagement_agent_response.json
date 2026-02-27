@@ -1,0 +1,38 @@
+{
+  "agent_name": "Engagement Agent",
+  "agent_id": "69a16d10c630aea0386cccd6",
+  "description": "Fetches recent mentions, replies, and DMs from Twitter. Analyzes sentiment and drafts friendly, on-brand responses for user approval.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "engagement_items": [
+      {
+        "user_handle": "string",
+        "user_name": "string",
+        "message": "string",
+        "type": "string",
+        "sentiment": "string",
+        "drafted_response": "string",
+        "timestamp": "string"
+      }
+    ],
+    "total_count": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "engagement_items": [
+      {
+        "user_handle": "sample string",
+        "user_name": "sample string",
+        "message": "sample string",
+        "type": "sample string",
+        "sentiment": "sample string",
+        "drafted_response": "sample string",
+        "timestamp": "sample string"
+      }
+    ],
+    "total_count": 0,
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "agent_name": "Analytics Agent",
+  "agent_id": "69a16d11c630aea0386cccd8",
+  "description": "Pulls recent tweet performance data (likes, retweets, replies, impressions) from Twitter, analyzes patterns, and generates a casual summary report with actionable recommendations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "top_performers": [
+      {
+        "tweet_text": "string",
+        "likes": "number",
+        "retweets": "number",
+        "replies": "number",
+        "impressions": "number"
+      }
+    ],
+    "engagement_patterns": "string",
+    "recommendations": [
+      "string"
+    ],
+    "overall_metrics": {
+      "total_posts": "number",
+      "avg_likes": "number",
+      "avg_retweets": "number",
+      "avg_replies": "number",
+      "engagement_rate": "string"
+    },
+    "report_summary": "string"
+  },
+  "example_response": {
+    "top_performers": [
+      {
+        "tweet_text": "sample string",
+        "likes": 0,
+        "retweets": 0,
+        "replies": 0,
+        "impressions": 0
+      }
+    ],
+    "engagement_patterns": "sample string",
+    "recommendations": [
+      "sample string"
+    ],
+    "overall_metrics": {
+      "total_posts": 0,
+      "avg_likes": 0,
+      "avg_retweets": 0,
+      "avg_replies": 0,
+      "engagement_rate": "sample string"
+    },
+    "report_summary": "sample string"
+  }
+}

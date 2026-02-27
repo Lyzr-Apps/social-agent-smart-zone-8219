@@ -1,0 +1,20 @@
+{
+  "agent_name": "Publishing Agent",
+  "agent_id": "69a16d0f095ad0316e3ee70b",
+  "description": "Takes user-approved post content and publishes it to Twitter. Handles tweet creation with proper formatting and character limits.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "tweet_content": "string",
+    "character_count": "number",
+    "message": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "tweet_content": "sample string",
+    "character_count": 0,
+    "message": "sample string"
+  }
+}
